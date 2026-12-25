@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+studyshare.db
+private_uploads/
+.env
